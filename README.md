@@ -17,10 +17,11 @@ To radar, dry smooth sand looks as dark as water, so flood maps are least reliab
 ## Run it
 
 ```bash
+python3 -m venv .venv
+source .venv/bin/activate
 pip install -e ".[dev]"
 pytest
 
-pip install -U huggingface_hub
 hf download blumenstiel/Sen1Floods11 sen1floods11_v1_1.tar.gz --repo-type dataset --local-dir data
 tar -xf data/sen1floods11_v1_1.tar.gz -C data
 python scripts/run_e0.py --data data

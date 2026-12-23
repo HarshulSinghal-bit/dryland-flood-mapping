@@ -21,7 +21,13 @@ def leave_one_flood_out(events: list[str], n_val: int = 2) -> dict:
 
     Check it with: pytest tests/test_splits.py
     """
-    raise NotImplementedError("Write leave_one_flood_out in src/dryflood/splits.py")
+    floods = sorted(set(events))
+    splits = {}
+    for i, test in enumerate(floods):
+        val = [floods[(i + k) % len(floods)] for k in range(1, n_val + 1)]
+        train = [f for f in floods if f != test and f not in val]
+        splits[test] = {"train": train, "val": val, "test": [test]}
+    return splits
 
 
 def save_splits(splits: dict, path: str | Path) -> None:

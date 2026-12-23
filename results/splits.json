@@ -1,0 +1,211 @@
+{
+  "Bolivia": {
+    "train": [
+      "Mekong",
+      "Nigeria",
+      "Pakistan",
+      "Paraguay",
+      "Somalia",
+      "Spain",
+      "Sri-Lanka",
+      "USA"
+    ],
+    "val": [
+      "Ghana",
+      "India"
+    ],
+    "test": [
+      "Bolivia"
+    ]
+  },
+  "Ghana": {
+    "train": [
+      "Bolivia",
+      "Nigeria",
+      "Pakistan",
+      "Paraguay",
+      "Somalia",
+      "Spain",
+      "Sri-Lanka",
+      "USA"
+    ],
+    "val": [
+      "India",
+      "Mekong"
+    ],
+    "test": [
+      "Ghana"
+    ]
+  },
+  "India": {
+    "train": [
+      "Bolivia",
+      "Ghana",
+      "Pakistan",
+      "Paraguay",
+      "Somalia",
+      "Spain",
+      "Sri-Lanka",
+      "USA"
+    ],
+    "val": [
+      "Mekong",
+      "Nigeria"
+    ],
+    "test": [
+      "India"
+    ]
+  },
+  "Mekong": {
+    "train": [
+      "Bolivia",
+      "Ghana",
+      "India",
+      "Paraguay",
+      "Somalia",
+      "Spain",
+      "Sri-Lanka",
+      "USA"
+    ],
+    "val": [
+      "Nigeria",
+      "Pakistan"
+    ],
+    "test": [
+      "Mekong"
+    ]
+  },
+  "Nigeria": {
+    "train": [
+      "Bolivia",
+      "Ghana",
+      "India",
+      "Mekong",
+      "Somalia",
+      "Spain",
+      "Sri-Lanka",
+      "USA"
+    ],
+    "val": [
+      "Pakistan",
+      "Paraguay"
+    ],
+    "test": [
+      "Nigeria"
+    ]
+  },
+  "Pakistan": {
+    "train": [
+      "Bolivia",
+      "Ghana",
+      "India",
+      "Mekong",
+      "Nigeria",
+      "Spain",
+      "Sri-Lanka",
+      "USA"
+    ],
+    "val": [
+      "Paraguay",
+      "Somalia"
+    ],
+    "test": [
+      "Pakistan"
+    ]
+  },
+  "Paraguay": {
+    "train": [
+      "Bolivia",
+      "Ghana",
+      "India",
+      "Mekong",
+      "Nigeria",
+      "Pakistan",
+      "Sri-Lanka",
+      "USA"
+    ],
+    "val": [
+      "Somalia",
+      "Spain"
+    ],
+    "test": [
+      "Paraguay"
+    ]
+  },
+  "Somalia": {
+    "train": [
+      "Bolivia",
+      "Ghana",
+      "India",
+      "Mekong",
+      "Nigeria",
+      "Pakistan",
+      "Paraguay",
+      "USA"
+    ],
+    "val": [
+      "Spain",
+      "Sri-Lanka"
+    ],
+    "test": [
+      "Somalia"
+    ]
+  },
+  "Spain": {
+    "train": [
+      "Bolivia",
+      "Ghana",
+      "India",
+      "Mekong",
+      "Nigeria",
+      "Pakistan",
+      "Paraguay",
+      "Somalia"
+    ],
+    "val": [
+      "Sri-Lanka",
+      "USA"
+    ],
+    "test": [
+      "Spain"
+    ]
+  },
+  "Sri-Lanka": {
+    "train": [
+      "Ghana",
+      "India",
+      "Mekong",
+      "Nigeria",
+      "Pakistan",
+      "Paraguay",
+      "Somalia",
+      "Spain"
+    ],
+    "val": [
+      "USA",
+      "Bolivia"
+    ],
+    "test": [
+      "Sri-Lanka"
+    ]
+  },
+  "USA": {
+    "train": [
+      "India",
+      "Mekong",
+      "Nigeria",
+      "Pakistan",
+      "Paraguay",
+      "Somalia",
+      "Spain",
+      "Sri-Lanka"
+    ],
+    "val": [
+      "Bolivia",
+      "Ghana"
+    ],
+    "test": [
+      "USA"
+    ]
+  }
+}

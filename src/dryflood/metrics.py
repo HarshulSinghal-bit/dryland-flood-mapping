@@ -24,7 +24,14 @@ def pixel_counts(pred: np.ndarray, label: np.ndarray) -> dict:
 
     Check it with: pytest tests/test_metrics.py
     """
-    raise NotImplementedError("Write pixel_counts in src/dryflood/metrics.py")
+    keep = label != -1
+    p = pred[keep]
+    y = label[keep]
+    tp = int(((p == 1) & (y == 1)).sum())
+    fp = int(((p == 1) & (y == 0)).sum())
+    fn = int(((p == 0) & (y == 1)).sum())
+    tn = int(((p == 0) & (y == 0)).sum())
+    return {"tp": tp, "fp": fp, "fn": fn, "tn": tn}
 
 
 def iou(tp: int, fp: int, fn: int) -> float:
@@ -35,7 +42,10 @@ def iou(tp: int, fp: int, fn: int) -> float:
 
     Before coding, answer this: why is tn not an input?
     """
-    raise NotImplementedError("Write iou in src/dryflood/metrics.py")
+    if tp + fp + fn == 0:
+        return math.nan
+    else:
+        return tp / (tp + fp + fn)
 
 
 def false_water_rate(fp: int, tn: int) -> float:
