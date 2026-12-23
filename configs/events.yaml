@@ -1,0 +1,14 @@
+# The 11 floods with hand-labelled tiles in Sen1Floods11 v1.1.
+# vh_threshold (dB) and dates are copied from Sen1Floods11_Metadata.geojson.
+# Keys match the start of each tile's file name. The metadata calls Mekong "Cambodia".
+Bolivia:   {country: Bolivia,   s1_date: 2018-02-15, vh_threshold: -20.44}
+Ghana:     {country: Ghana,     s1_date: 2018-09-18, vh_threshold: -22.81}
+India:     {country: India,     s1_date: 2016-08-12, vh_threshold: -21.56}
+Mekong:    {country: Cambodia,  s1_date: 2018-08-05, vh_threshold: -23.06}
+Nigeria:   {country: Nigeria,   s1_date: 2018-09-21, vh_threshold: -21.94}
+Pakistan:  {country: Pakistan,  s1_date: 2017-06-28, vh_threshold: -19.56}
+Paraguay:  {country: Paraguay,  s1_date: 2018-10-31, vh_threshold: -19.94}
+Somalia:   {country: Somalia,   s1_date: 2018-05-07, vh_threshold: -21.06}
+Spain:     {country: Spain,     s1_date: 2019-09-17, vh_threshold: -25.13}
+Sri-Lanka: {country: Sri Lanka, s1_date: 2017-05-30, vh_threshold: -21.69}
+USA:       {country: USA,       s1_date: 2019-05-22, vh_threshold: -22.62}
